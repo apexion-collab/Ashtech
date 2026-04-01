@@ -1,0 +1,166 @@
+.bgSlate {
+  background-color: var(--card);
+}
+
+@media (prefers-color-scheme: dark) {
+  .bgSlate { background-color: #0b1626; }
+}
+
+.sectionHeader {
+  text-align: center;
+  max-width: 700px;
+  margin: 0 auto 4rem;
+}
+
+.sectionTitle {
+  font-size: 2.5rem;
+  font-weight: 800;
+  color: var(--secondary);
+  margin-bottom: 1rem;
+}
+
+@media (prefers-color-scheme: dark) {
+  .sectionTitle { color: white; }
+}
+
+.sectionSubtitle {
+  font-size: 1.1rem;
+  color: var(--muted);
+  line-height: 1.6;
+}
+
+.servicesGrid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(320px, 1fr));
+  gap: 2rem;
+}
+
+.featuresLayout {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 5rem;
+  align-items: center;
+}
+
+.featuresList {
+  display: flex;
+  flex-direction: column;
+  gap: 2rem;
+  margin-top: 3rem;
+}
+
+.featureItem {
+  display: flex;
+  gap: 1.5rem;
+  align-items: flex-start;
+}
+
+.featureIcon {
+  width: 50px;
+  height: 50px;
+  border-radius: 50%;
+  background-color: rgba(245, 197, 24, 0.1);
+  color: var(--primary);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  flex-shrink: 0;
+}
+
+.featureTitle {
+  font-size: 1.25rem;
+  font-weight: 700;
+  margin-bottom: 0.5rem;
+  color: var(--secondary);
+}
+
+@media (prefers-color-scheme: dark) {
+  .featureTitle { color: white; }
+}
+
+.featureDesc {
+  color: var(--muted);
+  line-height: 1.5;
+}
+
+.featuresImg {
+  position: relative;
+}
+
+.imgWrapper {
+  width: 100%;
+  aspect-ratio: 4/5;
+  background: linear-gradient(135deg, #152238 0%, var(--secondary) 100%);
+  border-radius: 2rem;
+  position: relative;
+  overflow: hidden;
+}
+
+.imgWrapper::after {
+  content: '';
+  position: absolute;
+  top: 0; left: 0;
+  width: 100%; height: 100%;
+  background: url('https://images.unsplash.com/photo-1558444473-10170a46327e?auto=format&fit=crop&q=80&w=800') center/cover;
+  opacity: 0.8;
+}
+
+.ctaSection {
+  
+  background: transparent;
+}
+
+.ctaCard {
+  background-color: var(--primary);
+  /* Full bleed: removed border-radius and used 100% width */
+  padding: 4rem 0;
+  border-radius: 0;
+  text-align: center;
+  color: var(--secondary);
+  box-shadow: none;
+  width: 100%;
+  max-width: none;
+}
+
+.ctaTitle {
+  font-size: 2.5rem;
+  font-weight: 800;
+  margin-bottom: 1.5rem;
+  color: var(--secondary);
+}
+
+.ctaDesc {
+  font-size: 1.25rem;
+  opacity: 0.8;
+  margin-bottom: 2.5rem;
+  max-width: 600px;
+  margin-left: auto;
+  margin-right: auto;
+}
+
+.ctaActions {
+  display: flex;
+  gap: 1.5rem;
+  justify-content: center;
+}
+
+.ctaBtn {
+  padding: 1rem 2.5rem;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  text-decoration: none;
+  font-weight: 600;
+  border-radius: 0.5rem;
+}
+
+@media (max-width: 1024px) {
+  .featuresLayout { grid-template-columns: 1fr; gap: 3rem; }
+  .featuresImg { order: -1; max-width: 500px; margin: 0 auto; }
+}
+
+@media (max-width: 768px) {
+  .sectionTitle, .ctaTitle { font-size: 2rem; }
+  .ctaCard { padding: 2rem 1.5rem; width: 97%; }
+  .ctaActions { flex-direction: column; }
+}

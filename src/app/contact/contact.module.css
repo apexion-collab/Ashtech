@@ -1,0 +1,215 @@
+.contactHero {
+  background-color: var(--secondary);
+  color: white;
+  padding-top: 10rem;
+}
+
+.textCenter { text-align: center; }
+
+.pageTitle {
+  font-size: 3.5rem;
+  font-weight: 800;
+  margin-bottom: 1.5rem;
+}
+
+.highlight { color: var(--primary); }
+
+.pageSubtitle {
+  font-size: 1.25rem;
+  opacity: 0.8;
+  max-width: 600px;
+  margin: 0 auto;
+}
+
+.bgSlate { background-color: var(--card); }
+
+@media (prefers-color-scheme: dark) {
+  .bgSlate { background-color: #0b1626; }
+}
+
+.contactGrid {
+  display: grid;
+  grid-template-columns: 0.8fr 1.2fr;
+  gap: 5rem;
+  align-items: flex-start;
+}
+
+.sectionTitle {
+  font-size: 2.25rem;
+  font-weight: 800;
+  color: var(--secondary);
+  margin-bottom: 1.5rem; /* Reduced from 2.5rem */
+}
+
+@media (prefers-color-scheme: dark) {
+  .sectionTitle { color: white; }
+}
+
+.infoSide {
+  display: flex;
+  flex-direction: column;
+  gap: 2.5rem; /* Slightly reduced gap */
+  padding-top: 3rem; /* Aligns with formSide padding */
+}
+
+.infoItem {
+  display: flex;
+  gap: 1.5rem;
+  align-items: flex-start;
+}
+
+.infoIcon {
+  width: 48px;
+  height: 48px;
+  background-color: rgba(245, 197, 24, 0.1);
+  color: var(--primary);
+  border-radius: 50%;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  flex-shrink: 0;
+}
+
+.infoBody h3 {
+  font-size: 1.25rem;
+  font-weight: 700;
+  color: var(--secondary);
+  margin-bottom: 0.5rem;
+}
+
+@media (prefers-color-scheme: dark) {
+  .infoBody h3 { color: white; }
+}
+
+.infoDetails {
+  display: flex;
+  flex-direction: column;
+  gap: 0.25rem;
+}
+
+.infoLink, .infoText {
+  color: var(--muted);
+  line-height: 1.6;
+  text-decoration: none;
+  font-size: 1.1rem;
+  transition: color 0.3s ease;
+}
+
+.infoLink:hover {
+  color: var(--primary);
+}
+
+.formSide {
+  background-color: var(--background);
+  padding: 3rem;
+  border-radius: 1.5rem;
+  border: 1px solid var(--border);
+}
+
+@media (prefers-color-scheme: dark) {
+  .formSide { background-color: #152238; }
+}
+
+.contactForm {
+  display: flex;
+  flex-direction: column;
+  gap: 1.5rem;
+}
+
+.formGroup {
+  display: flex;
+  flex-direction: column;
+  gap: 0.5rem;
+}
+
+.formGroup label {
+  font-weight: 700;
+  font-size: 0.9rem;
+  color: var(--secondary);
+}
+
+@media (prefers-color-scheme: dark) {
+  .formGroup label { color: white; }
+}
+
+.inputField, .textareaField {
+  padding: 1rem;
+  border-radius: 0.75rem;
+  border: 1px solid var(--border);
+  background-color: var(--background);
+  color: var(--foreground);
+  font-family: inherit;
+  transition: 0.3s;
+  width: 100%;
+}
+
+@media (prefers-color-scheme: dark) {
+  .inputField, .textareaField { background-color: #0b1626; }
+}
+
+.inputField:focus, .textareaField:focus {
+  outline: none;
+  border-color: var(--primary);
+  box-shadow: 0 0 0 3px rgba(245, 197, 24, 0.1);
+}
+
+.submitBtn {
+  width: 85%;
+  padding: 0.85rem 2rem;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 0.75rem;
+  margin: 1rem auto 0; /* Centered */
+  font-size: 1rem;
+}
+
+.socialLinks {
+  display: flex;
+  gap: 1rem;
+  margin-top: 0.5rem;
+}
+
+.socialIcon {
+  width: 38px;
+  height: 38px;
+  background-color: var(--background);
+  border: 1px solid var(--border);
+  color: var(--secondary);
+  border-radius: 50%;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  transition: all 0.3s ease;
+  text-decoration: none;
+}
+
+@media (prefers-color-scheme: dark) {
+  .socialIcon { background-color: #152238; color: white; }
+}
+
+.socialIcon:hover {
+  background-color: var(--primary);
+  color: var(--secondary);
+  transform: translateY(-5px);
+  border-color: var(--primary);
+  box-shadow: 0 10px 20px rgba(245, 197, 24, 0.2);
+}
+
+.btnIcon {
+  display: flex;
+  align-items: center;
+}
+
+@media (max-width: 1024px) {
+  .contactGrid {
+    grid-template-columns: 1fr;
+    gap: 4rem;
+  }
+  .pageTitle { font-size: 2.75rem; }
+}
+
+@media (max-width: 768px) {
+  .formSide { padding: 2rem 1.5rem; }
+  .submitBtn { width: 100%; }
+}
