@@ -105,53 +105,12 @@
   opacity: 0.8;
 }
 
-.ctaSection {
-  
-  background: transparent;
-}
-
-.ctaCard {
-  background-color: var(--primary);
-  /* Full bleed: removed border-radius and used 100% width */
-  padding: 4rem 0;
-  border-radius: 0;
-  text-align: center;
-  color: var(--secondary);
-  box-shadow: none;
-  width: 100%;
-  max-width: none;
-}
-
-.ctaTitle {
-  font-size: 2.5rem;
-  font-weight: 800;
-  margin-bottom: 1.5rem;
-  color: var(--secondary);
-}
-
-.ctaDesc {
-  font-size: 1.25rem;
-  opacity: 0.8;
-  margin-bottom: 2.5rem;
-  max-width: 600px;
-  margin-left: auto;
-  margin-right: auto;
-}
-
-.ctaActions {
-  display: flex;
-  gap: 1.5rem;
-  justify-content: center;
-}
-
-.ctaBtn {
-  padding: 1rem 2.5rem;
-  display: inline-flex;
-  align-items: center;
-  justify-content: center;
-  text-decoration: none;
-  font-weight: 600;
-  border-radius: 0.5rem;
+.preFooterSection {
+  position: relative;
+  z-index: 3;
+  background-color: var(--background);
+  padding-bottom: 1.5rem;
+  box-shadow: 0 24px 45px -24px rgba(10, 22, 40, 0.45);
 }
 
 @media (max-width: 1024px) {
@@ -160,7 +119,9 @@
 }
 
 @media (max-width: 768px) {
-  .sectionTitle, .ctaTitle { font-size: 2rem; }
-  .ctaCard { padding: 2rem 1.5rem; width: 97%; }
-  .ctaActions { flex-direction: column; }
+  .sectionTitle { font-size: 2rem; }
+
+  .preFooterSection {
+    padding-bottom: 1rem;
+  }
 }

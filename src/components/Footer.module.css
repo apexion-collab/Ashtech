@@ -1,20 +1,72 @@
 .footer {
-  position: relative;
+  position: sticky;
+  bottom: 0;
+  width: 100%;
   background-image: linear-gradient(rgba(10, 22, 40, 0.92), rgba(10, 22, 40, 0.92)), url('/assets/footer.jpg');
   background-size: cover;
   background-position: center;
   background-repeat: no-repeat;
   color: white;
-  padding-top: 5rem;
-  padding-bottom: 2rem;
-  z-index: 1;
+  padding-top: 0;
+  padding-bottom: 1.5rem;
+  z-index: 0.5;
+}
+
+.footer::before {
+  content: "";
+  position: absolute;
+  top: -22px;
+  left: 0;
+  width: 100%;
+  height: 22px;
+  pointer-events: none;
+  background: linear-gradient(to bottom, rgba(10, 22, 40, 0), rgba(10, 22, 40, 0.35));
+}
+
+.ctaStrip {
+  background-color: #efefef;
+}
+
+.ctaStripInner {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  align-items: center;
+}
+
+.ctaItem {
+  display: flex;
+  align-items: center;
+  gap: 1rem;
+  padding: 1.75rem 1.25rem;
+  color: #1f1f1f;
+  text-decoration: none;
+}
+
+.ctaIcon {
+  color: var(--primary);
+  flex-shrink: 0;
+}
+
+.ctaLabel {
+  text-transform: uppercase;
+  font-weight: 700;
+  font-size: 0.7rem;
+  letter-spacing: 0.06em;
+  margin-bottom: 0.3rem;
+}
+
+.ctaText {
+  font-size: 0.85rem;
+  color: #3a3a3a;
+  line-height: 1.35;
 }
 
 .footerGrid {
   display: grid;
   grid-template-columns: 2fr 1fr 1fr 1.5fr;
   gap: 3rem;
-  margin-bottom: 4rem;
+  padding-top: 4rem;
+  margin-bottom: 2rem;
 }
 
 .logo {
@@ -66,7 +118,7 @@
 .footerTitle {
   font-size: 1.25rem;
   font-weight: 700;
-  margin-bottom: 2rem;
+  margin-bottom: 1.5rem;
   position: relative;
 }
 
@@ -119,21 +171,15 @@
   display: flex;
   justify-content: space-between;
   align-items: center;
-  font-size: 0.9rem;
+  font-size: 0.8rem;
   opacity: 0.6;
 }
 
-.legalLinks {
-  display: flex;
-  gap: 2rem;
-}
-
-.legalLinks a {
-  color: white;
-  text-decoration: none;
-}
-
 @media (max-width: 1024px) {
+  .ctaStripInner {
+    grid-template-columns: 1fr;
+  }
+
   .footerGrid {
     grid-template-columns: 1fr 1fr;
   }

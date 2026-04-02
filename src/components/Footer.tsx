@@ -1,14 +1,42 @@
 "use client";
 
 import Link from "next/link";
-import { Phone, Mail, MapPin, Globe, Share2, Users, Send } from "lucide-react";
+import { Phone, Mail, MapPin } from "lucide-react";
 import styles from "./Footer.module.css";
 
 export default function Footer() {
   const currentYear = new Date().getFullYear();
 
   return (
-    <footer className={`${styles.footer} section-padding`}>
+    <footer className={styles.footer}>
+      <div className={styles.ctaStrip}>
+        <div className={`container ${styles.ctaStripInner}`}>
+          <a href="mailto:info@ashtech.co.zw" className={styles.ctaItem}>
+            <Mail size={24} className={styles.ctaIcon} />
+            <div>
+              <p className={styles.ctaLabel}>Email</p>
+              <p className={styles.ctaText}>info@ashtech.co.zw</p>
+            </div>
+          </a>
+
+          <a href="tel:+263784094268" className={styles.ctaItem}>
+            <Phone size={24} className={styles.ctaIcon} />
+            <div>
+              <p className={styles.ctaLabel}>Phone</p>
+              <p className={styles.ctaText}>+263 784 094 268</p>
+            </div>
+          </a>
+
+          <div className={styles.ctaItem}>
+            <MapPin size={24} className={styles.ctaIcon} />
+            <div>
+              <p className={styles.ctaLabel}>Find Us</p>
+              <p className={styles.ctaText}>Hwange, Zimbabwe</p>
+            </div>
+          </div>
+        </div>
+      </div>
+
       <div className={`container ${styles.footerGrid}`}>
         <div className={styles.footerBrand}>
           <Link href="/" className={styles.logo}>
@@ -72,10 +100,6 @@ export default function Footer() {
 
       <div className={`container ${styles.footerBottom}`}>
         <p>&copy; {currentYear} Ashtech Electronics. All rights reserved.</p>
-        <div className={styles.legalLinks}>
-          <Link href="/privacy">Privacy Policy</Link>
-          <Link href="/terms">Terms of Service</Link>
-        </div>
       </div>
     </footer>
   );

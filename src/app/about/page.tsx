@@ -1,9 +1,25 @@
 "use client";
 
+import { useEffect, useState } from "react";
 import { ShieldCheck, Zap, Heart, Trophy, Users } from "lucide-react";
 import styles from "./page.module.css";
 
 export default function AboutPage() {
+  const missionImages = [
+    "/assets/solarinstall.jpeg",
+    "/assets/team.jpeg",
+    "/assets/teamroof.jpeg",
+  ];
+  const [activeSlide, setActiveSlide] = useState(0);
+
+  useEffect(() => {
+    const intervalId = setInterval(() => {
+      setActiveSlide((prev) => (prev + 1) % missionImages.length);
+    }, 5000);
+
+    return () => clearInterval(intervalId);
+  }, [missionImages.length]);
+
   const values = [
     {
       icon: ShieldCheck,
@@ -88,7 +104,13 @@ export default function AboutPage() {
           
           <div className={styles.storyVisual}>
             <div className={styles.imgFrame}>
-              <div className={styles.imgPlaceholder}></div>
+              {missionImages.map((image, index) => (
+                <div
+                  key={image}
+                  className={`${styles.slideImage} ${index === activeSlide ? styles.slideActive : ""}`}
+                  style={{ backgroundImage: `url('${image}')` }}
+                />
+              ))}
             </div>
           </div>
         </div>

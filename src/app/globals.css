@@ -1,8 +1,8 @@
 :root {
-  --primary: #F5C518; /* Electric Yellow */
+  --primary: #F5C518;
   --primary-hover: #D4A915;
-  --secondary: #0A1628; /* Deep Navy */
-  --accent: #FF6B35; /* Bright Orange */
+  --secondary: #0A1628; 
+  --accent: #FF6B35;
   --background: #FFFFFF;
   --foreground: #1A1A1A;
   --muted: #64748B;
@@ -35,6 +35,16 @@ body {
   background-color: var(--background);
   color: var(--foreground);
   scroll-behavior: smooth;
+}
+
+body {
+  position: relative;
+}
+
+.siteContent {
+  position: relative;
+  z-index: 2;
+  background-color: var(--background);
 }
 
 a {
@@ -95,3 +105,4 @@ ul {
     padding: 3rem 0;
   }
 }
+

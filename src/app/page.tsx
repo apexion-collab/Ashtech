@@ -73,25 +73,6 @@ export default function Home() {
     <div className={styles.main}>
       <HeroSection />
 
-      {/* Services Section */}
-      <section className={`section-padding ${styles.bgSlate}`}>
-        <div className="container">
-          <div className={styles.sectionHeader}>
-            <h2 className={styles.sectionTitle}>Our Expert Services</h2>
-            <p className={styles.sectionSubtitle}>
-              From solar to sparking outlets, we've got you covered with 
-              professional-grade electrical work.
-            </p>
-          </div>
-
-          <div className={styles.servicesGrid}>
-            {services.map((service, index) => (
-              <ServiceCard key={index} {...service} />
-            ))}
-          </div>
-        </div>
-      </section>
-
       {/* Why Choose Us */}
       <section className="section-padding">
         <div className="container">
@@ -126,19 +107,25 @@ export default function Home() {
         </div>
       </section>
 
-      {/* CTA Section - Full Width */}
-      <section className={styles.ctaSection}>
-        <div className={styles.ctaCard}>
-          <div className="container">
-            <h2 className={styles.ctaTitle}>Ready to start your electrical project</h2>
-            <p className={styles.ctaDesc}>Get in touch with us today for consultation</p>
-            <div className={styles.ctaActions}>
-              <a href="/contact" className={`btn btn-primary ${styles.ctaBtn}`}>Contact Us Today</a>
-              <a href="tel:+263784094268" className={`btn btn-secondary ${styles.ctaBtn}`}>Call +263 784 094 268</a>
-            </div>
+      {/* Services Section */}
+      <section className={`section-padding ${styles.bgSlate} ${styles.preFooterSection}`}>
+        <div className="container">
+          <div className={styles.sectionHeader}>
+            <h2 className={styles.sectionTitle}>Our Expert Services</h2>
+            <p className={styles.sectionSubtitle}>
+              From solar to sparking outlets, we've got you covered with 
+              professional-grade electrical work.
+            </p>
+          </div>
+
+          <div className={styles.servicesGrid}>
+            {services.map((service, index) => (
+              <ServiceCard key={index} {...service} />
+            ))}
           </div>
         </div>
       </section>
+
     </div>
   );
 }

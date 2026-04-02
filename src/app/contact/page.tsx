@@ -68,7 +68,7 @@ export default function ContactPage() {
         <div className="container">
           <div className={styles.contactGrid}>
             
-            {/* Left Side: Contact Information (Simplified Text) */}
+            {/* Left Side: Contact Information */}
             <motion.div 
               initial={{ opacity: 0, x: -30 }}
               whileInView={{ opacity: 1, x: 0 }}
