@@ -1,7 +1,7 @@
 "use client";
 
 import Link from "next/link";
-import { Zap, Phone, Mail, MapPin, Globe, Share2, Users, Send } from "lucide-react";
+import { Phone, Mail, MapPin, Globe, Share2, Users, Send } from "lucide-react";
 import styles from "./Footer.module.css";
 
 export default function Footer() {
@@ -12,8 +12,7 @@ export default function Footer() {
       <div className={`container ${styles.footerGrid}`}>
         <div className={styles.footerBrand}>
           <Link href="/" className={styles.logo}>
-            <Zap size={28} fill="var(--primary)" />
-            <span className={styles.logoText}>Ashtech <span className={styles.highlight}>electronics</span></span>
+            <span className={styles.logoText}>Ashtech <span className={styles.highlight}>Electronics</span></span>
           </Link>
           <p className={styles.brandDesc}>
             Professional electrical services for residential and commercial needs. 
@@ -72,7 +71,7 @@ export default function Footer() {
       </div>
 
       <div className={`container ${styles.footerBottom}`}>
-        <p>&copy; {currentYear} Ashtech electronics. All rights reserved.</p>
+        <p>&copy; {currentYear} Ashtech Electronics. All rights reserved.</p>
         <div className={styles.legalLinks}>
           <Link href="/privacy">Privacy Policy</Link>
           <Link href="/terms">Terms of Service</Link>

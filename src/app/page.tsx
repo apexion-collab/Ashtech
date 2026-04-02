@@ -97,7 +97,7 @@ export default function Home() {
         <div className="container">
           <div className={styles.featuresLayout}>
             <div className={styles.featuresContent}>
-              <h2 className={styles.sectionTitle}>Why Ashtech electronics?</h2>
+              <h2 className={styles.sectionTitle}>Why Ashtech Electronics?</h2>
               <p className={styles.sectionSubtitle}>
                 We've built our reputation on reliability and excellence. 
                 Whether it's a simple fix or a major solar project, we treat 

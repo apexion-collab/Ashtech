@@ -1,0 +1,91 @@
+.serviceCard {
+  position: relative;
+  background-color: var(--card);
+  border-radius: 1.5rem;
+  padding: 2.5rem;
+  height: 100%;
+  border: 1px solid var(--border);
+  transition: all 0.3s ease;
+  overflow: hidden;
+}
+
+@media (prefers-color-scheme: dark) {
+  .serviceCard { background-color: #152238; border: 1px solid rgba(255, 255, 255, 0.05); }
+}
+
+.serviceCard:hover {
+  transform: translateY(-5px);
+  border-color: var(--primary);
+  box-shadow: 0 20px 40px rgba(0, 0, 0, 0.05);
+}
+
+.cardInner {
+  position: relative;
+  z-index: 1;
+}
+
+.iconWrapper {
+  width: 64px;
+  height: 64px;
+  border-radius: 1rem;
+  background-color: rgba(245, 197, 24, 0.1);
+  color: var(--primary);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  margin-bottom: 2rem;
+  transition: 0.3s;
+}
+
+.serviceCard:hover .iconWrapper {
+  background-color: var(--primary);
+  color: var(--secondary);
+  transform: scale(1.1);
+}
+
+.cardTitle {
+  font-size: 1.5rem;
+  font-weight: 700;
+  margin-bottom: 1rem;
+  color: var(--secondary);
+}
+
+@media (prefers-color-scheme: dark) {
+  .cardTitle { color: white; }
+}
+
+.cardDesc {
+  color: var(--muted);
+  line-height: 1.6;
+  margin-bottom: 2rem;
+  font-size: 1rem;
+}
+
+.cardLink {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.5rem;
+  font-weight: 700;
+  color: var(--secondary);
+  transition: 0.3s;
+  font-size: 0.9rem;
+}
+
+@media (prefers-color-scheme: dark) {
+  .cardLink { color: var(--primary); }
+}
+
+.cardLink:hover {
+  gap: 0.75rem;
+}
+
+.serviceCard::after {
+  content: '';
+  position: absolute;
+  top: 0;
+  right: 0;
+  width: 100px;
+  height: 100px;
+  background: radial-gradient(circle at top right, rgba(245, 197, 24, 0.05), transparent 70%);
+  z-index: 0;
+}

@@ -7,8 +7,8 @@ import Footer from "@/components/Footer";
 const inter = Inter({ subsets: ["latin"] });
 
 export const metadata: Metadata = {
-  title: "Ashtech electronics | Solar, Wiring & Electrical Services",
-  description: "Ashtech electronics provides expert solar installation, wiring, panel upgrades, and 24/7 emergency electrical services for homes and businesses.",
+  title: "Ashtech Electronics",
+  description: "Ashtech Electronics provides expert solar installation, wiring, panel upgrades, and 24/7 emergency electrical services for homes and businesses.",
 };
 
 export default function RootLayout({

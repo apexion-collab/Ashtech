@@ -58,7 +58,7 @@ export default function ContactPage() {
         <div className={`container ${styles.textCenter}`}>
           <h1 className={styles.pageTitle}>Contact <span className={styles.highlight}>Us</span></h1>
           <p className={styles.pageSubtitle}>
-            Reach out to the experts at Ashtech electronics today.
+            Reach out to the experts at Ashtech Electronics today.
           </p>
         </div>
       </section>
